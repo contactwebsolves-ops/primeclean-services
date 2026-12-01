@@ -1,4 +1,4 @@
-import logo from "@/assets/primeclean-logo-droplet.png.asset.json";
+import logo from "@/assets/primeclean-logo-brand.png.asset.json";
 import { useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
 import { ChevronDown, Facebook, Instagram, MapPin, Menu, Phone, ShoppingBag, X } from "lucide-react";
