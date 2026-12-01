@@ -7,7 +7,7 @@ import { services } from "@/lib/site-data";
 
 export function Brand({ inverse = false }: { inverse?: boolean }) {
   return <Link to="/" aria-label="PrimeClean Services home" className={`inline-flex items-center ${inverse ? "rounded-xl bg-card px-5 py-3 shadow-lg ring-1 ring-primary-foreground/20 transition hover:-translate-y-0.5 hover:shadow-xl" : ""}`}>
-    <img src={logo.url} alt="PrimeClean Services" width={1410} height={349} className={inverse ? "h-10 w-auto" : "h-10 w-auto sm:h-11"} />
+    <img src={logo.url} alt="PrimeClean Services" width={1410} height={349} className={inverse ? "h-8 w-auto" : "h-8 w-auto sm:h-9"} />
   </Link>;
 }
 
