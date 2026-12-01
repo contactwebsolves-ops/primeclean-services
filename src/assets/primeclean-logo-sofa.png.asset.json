@@ -1,11 +1,11 @@
 {
-  "version": 1,
-  "asset_id": "eb3fbba4-f95c-41db-8c59-2a81a881e89e",
-  "project_id": "3e695de6-92aa-4439-b540-feac29db6342",
-  "url": "/__l5e/assets-v1/eb3fbba4-f95c-41db-8c59-2a81a881e89e/primeclean-logo-sofa.png",
-  "r2_key": "a/v1/3e695de6-92aa-4439-b540-feac29db6342/eb3fbba4-f95c-41db-8c59-2a81a881e89e/primeclean-logo-sofa.png",
-  "original_filename": "primeclean-logo-sofa.png",
-  "size": 374287,
+  "asset_id": "2efd9391-a99f-4e80-aaf1-de576f22c721",
   "content_type": "image/png",
-  "created_at": "2026-12-01T06:04:05Z"
+  "created_at": "2026-09-24T18:24:31Z",
+  "original_filename": "primeclean-logo-crop.png",
+  "project_id": "3e695de6-92aa-4439-b540-feac29db6342",
+  "r2_key": "a/v1/3e695de6-92aa-4439-b540-feac29db6342/2efd9391-a99f-4e80-aaf1-de576f22c721/primeclean-logo-crop.png",
+  "size": 40998,
+  "url": "/__l5e/assets-v1/2efd9391-a99f-4e80-aaf1-de576f22c721/primeclean-logo-crop.png",
+  "version": 1
 }
